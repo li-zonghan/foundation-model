@@ -1,0 +1,451 @@
+{
+ "dataset": "gratitude",
+ "profile": {
+  "labels": {
+   "sex": {
+    "1": "Male",
+    "2": "Female",
+    "3": "Other",
+    "4": "Prefer not to answer"
+   },
+   "social_class": {
+    "1": "lower/working",
+    "2": "lower middle",
+    "3": "middle",
+    "4": "upper middle",
+    "5": "upper",
+    "6": "prefer not to answer"
+   },
+   "marital_status": {
+    "1": "Never married",
+    "2": "Married/In a domestic partnership",
+    "3": "Widowed",
+    "4": "Divorced",
+    "5": "Other"
+   },
+   "grow_up": {
+    "1": "Small town",
+    "2": "Suburb of medium sized city",
+    "3": "Medium sized city",
+    "4": "Suburb of a large sized city",
+    "5": "Large city"
+   },
+   "belief_in_god": {
+    "1": "I currently believe in God",
+    "2": "I formerly believed in God, but no longer believe in God.",
+    "3": "I have never believed in God"
+   },
+   "religion_6": {
+    "1": "A religious person",
+    "2": "Not a religious person",
+    "3": "An atheist"
+   },
+   "religion_1": {
+    "1": "Very important",
+    "2": "Rather important",
+    "3": "Not very important",
+    "4": "Not at all important"
+   }
+  },
+  "questions": {
+   "sex": "Please select the term below that best describes your gender identity: (1-Male; 2-Female; 3-Other; 4-Prefer not to answer)",
+   "social_class": "How would you rate your social class? (1-lower/working; 2-lower middle; 3-middle; 4-upper middle; 5-upper; 6-prefer not to answer)",
+   "elementary": "How many times did you move between the ages of 5-10? (0-5+)",
+   "middle": "How many times did you move between the ages of 11-14? (0-5+)",
+   "high": "How many times did you move between the ages of 15-18? (0-5+)",
+   "belief_in_god": "Which of these statements comes closest to describing your own belief in God?",
+   "religion_6": "Independently of whether you attend religious services or not, which would you say you are?",
+   "religion_1": "How important is religion in your life? (1-Very important; 2-Rather important; 3-Not very important; 4-Not at all important)"
+  }
+ },
+ "materials": {
+  "events": "In life, there are events, both large and small, that end up affecting us. For the next few minutes, think back over the past day (past 24 hours) and write down five events that somehow affected you.\n\nAs you write, don’t worry about perfect grammar and spelling, and remember that anything you write will remain strictly confidential. Should an experimenter read this entry in the future, it will be identifiable only by a participant number and not by your name.",
+  "int.events": "In life, there are events, both large and small, that end up affecting us. For the next few minutes, think back over the past day (past 24 hours) and write down five interesting events that somehow affected you.\n\nAs you write, don’t worry about perfect grammar and spelling, and remember that anything you write will remain strictly confidential. Should an experimenter read this entry in the future, it will be identifiable only by a participant number and not by your name."
+ },
+ "task": {
+  "instruction": "Complete the assigned writing or reflection task as this person realistically would. Do not explain or evaluate the task.",
+  "entries_format": {
+   "events": "{\"entries\": [\"<entry 1>\", \"<entry 2>\", \"<entry 3>\", \"<entry 4>\", \"<entry 5>\"]}",
+   "int.events": "{\"entries\": [\"<entry 1>\", \"<entry 2>\", \"<entry 3>\", \"<entry 4>\", \"<entry 5>\"]}"
+  }
+ },
+ "example_note": {
+  "measure": "Assigned task before the questionnaire: Measurement Only.",
+  "events": "Assigned task before the questionnaire: Events List.",
+  "int.events": "Assigned task before the questionnaire: Interesting Events List."
+ },
+ "outcomes": {
+  "positive_affect": {
+   "intro": "Indicate the extent to which each adjective describes the person's current psychological state after completing the assigned task.",
+   "outro": "",
+   "items": [
+    {
+     "key": "happy",
+     "text": "happy",
+     "minimum": 1,
+     "maximum": 7,
+     "labels": [
+      [
+       1,
+       "not at all"
+      ],
+      [
+       7,
+       "extremely"
+      ]
+     ]
+    },
+    {
+     "key": "pleased",
+     "text": "pleased",
+     "minimum": 1,
+     "maximum": 7,
+     "labels": [
+      [
+       1,
+       "not at all"
+      ],
+      [
+       7,
+       "extremely"
+      ]
+     ]
+    },
+    {
+     "key": "satisfied",
+     "text": "satisfied",
+     "minimum": 1,
+     "maximum": 7,
+     "labels": [
+      [
+       1,
+       "not at all"
+      ],
+      [
+       7,
+       "extremely"
+      ]
+     ]
+    },
+    {
+     "key": "joyful",
+     "text": "joyful",
+     "minimum": 1,
+     "maximum": 7,
+     "labels": [
+      [
+       1,
+       "not at all"
+      ],
+      [
+       7,
+       "extremely"
+      ]
+     ]
+    },
+    {
+     "key": "content",
+     "text": "content",
+     "minimum": 1,
+     "maximum": 7,
+     "labels": [
+      [
+       1,
+       "not at all"
+      ],
+      [
+       7,
+       "extremely"
+      ]
+     ]
+    }
+   ]
+  },
+  "negative_affect": {
+   "intro": "Indicate the extent to which each adjective describes the person's current psychological state after completing the assigned task.",
+   "outro": "",
+   "items": [
+    {
+     "key": "sad",
+     "text": "sad",
+     "minimum": 1,
+     "maximum": 7,
+     "labels": [
+      [
+       1,
+       "not at all"
+      ],
+      [
+       7,
+       "extremely"
+      ]
+     ]
+    },
+    {
+     "key": "nervous",
+     "text": "nervous",
+     "minimum": 1,
+     "maximum": 7,
+     "labels": [
+      [
+       1,
+       "not at all"
+      ],
+      [
+       7,
+       "extremely"
+      ]
+     ]
+    },
+    {
+     "key": "depressed",
+     "text": "depressed",
+     "minimum": 1,
+     "maximum": 7,
+     "labels": [
+      [
+       1,
+       "not at all"
+      ],
+      [
+       7,
+       "extremely"
+      ]
+     ]
+    },
+    {
+     "key": "anxious",
+     "text": "anxious",
+     "minimum": 1,
+     "maximum": 7,
+     "labels": [
+      [
+       1,
+       "not at all"
+      ],
+      [
+       7,
+       "extremely"
+      ]
+     ]
+    }
+   ]
+  },
+  "optimism": {
+   "intro": "Indicate the extent to which each adjective describes the person's current psychological state after completing the assigned task.",
+   "outro": "",
+   "items": [
+    {
+     "key": "optimistic",
+     "text": "optimistic",
+     "minimum": 1,
+     "maximum": 7,
+     "labels": [
+      [
+       1,
+       "not at all"
+      ],
+      [
+       7,
+       "extremely"
+      ]
+     ]
+    },
+    {
+     "key": "hopeful",
+     "text": "hopeful",
+     "minimum": 1,
+     "maximum": 7,
+     "labels": [
+      [
+       1,
+       "not at all"
+      ],
+      [
+       7,
+       "extremely"
+      ]
+     ]
+    }
+   ]
+  },
+  "envy": {
+   "intro": "Indicate the extent to which each adjective describes the person's current psychological state after completing the assigned task.",
+   "outro": "",
+   "items": [
+    {
+     "key": "envious",
+     "text": "envious",
+     "minimum": 1,
+     "maximum": 7,
+     "labels": [
+      [
+       1,
+       "not at all"
+      ],
+      [
+       7,
+       "extremely"
+      ]
+     ]
+    },
+    {
+     "key": "bitter",
+     "text": "bitter",
+     "minimum": 1,
+     "maximum": 7,
+     "labels": [
+      [
+       1,
+       "not at all"
+      ],
+      [
+       7,
+       "extremely"
+      ]
+     ]
+    },
+    {
+     "key": "jealous",
+     "text": "jealous",
+     "minimum": 1,
+     "maximum": 7,
+     "labels": [
+      [
+       1,
+       "not at all"
+      ],
+      [
+       7,
+       "extremely"
+      ]
+     ]
+    }
+   ]
+  },
+  "indebtedness": {
+   "intro": "Indicate the extent to which each adjective describes the person's current psychological state after completing the assigned task.",
+   "outro": "",
+   "items": [
+    {
+     "key": "obligated",
+     "text": "obligated",
+     "minimum": 1,
+     "maximum": 7,
+     "labels": [
+      [
+       1,
+       "not at all"
+      ],
+      [
+       7,
+       "extremely"
+      ]
+     ]
+    },
+    {
+     "key": "indebted",
+     "text": "indebted",
+     "minimum": 1,
+     "maximum": 7,
+     "labels": [
+      [
+       1,
+       "not at all"
+      ],
+      [
+       7,
+       "extremely"
+      ]
+     ]
+    }
+   ]
+  },
+  "life_satisfaction": {
+   "intro": "Indicate how strongly the person agrees or disagrees with each statement.",
+   "outro": "",
+   "items": [
+    {
+     "key": "ls_1",
+     "text": "In most ways my life is close to my ideal.",
+     "minimum": 1,
+     "maximum": 7,
+     "labels": [
+      [
+       1,
+       "strongly disagree"
+      ],
+      [
+       7,
+       "strongly agree"
+      ]
+     ]
+    },
+    {
+     "key": "ls_2",
+     "text": "The conditions of my life are excellent.",
+     "minimum": 1,
+     "maximum": 7,
+     "labels": [
+      [
+       1,
+       "strongly disagree"
+      ],
+      [
+       7,
+       "strongly agree"
+      ]
+     ]
+    },
+    {
+     "key": "ls_3",
+     "text": "I am satisfied with my life.",
+     "minimum": 1,
+     "maximum": 7,
+     "labels": [
+      [
+       1,
+       "strongly disagree"
+      ],
+      [
+       7,
+       "strongly agree"
+      ]
+     ]
+    },
+    {
+     "key": "ls_4",
+     "text": "So far I have gotten the important things I want in life.",
+     "minimum": 1,
+     "maximum": 7,
+     "labels": [
+      [
+       1,
+       "strongly disagree"
+      ],
+      [
+       7,
+       "strongly agree"
+      ]
+     ]
+    },
+    {
+     "key": "ls_5",
+     "text": "If I could live my life over, I would change almost nothing.",
+     "minimum": 1,
+     "maximum": 7,
+     "labels": [
+      [
+       1,
+       "strongly disagree"
+      ],
+      [
+       7,
+       "strongly agree"
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

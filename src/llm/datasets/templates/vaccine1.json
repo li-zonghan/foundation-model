@@ -1,0 +1,127 @@
+{
+ "dataset": "vaccine1",
+ "profile": {
+  "gender": {
+   "0.5": "man",
+   "-0.5": "woman"
+  },
+  "political_preference": {
+   "-2.5": "Strongly Democratic",
+   "-1.5": "Democratic",
+   "-0.5": "Lean Democratic",
+   "0.5": "Lean Republican",
+   "1.5": "Republican",
+   "2.5": "Strongly Republican"
+  },
+  "questions": {
+   "pre_vaccine": "Have you received a vaccine to prevent COVID-19?",
+   "pre_booster": "Have you received an additional \"booster\" shot of a COVID-19 vaccine after completing your initial 1 or 2 dose vaccine series?",
+   "children_over5_vax": "Have any of your children between 5 and 18 years old received the COVID-19 vaccine?"
+  }
+ },
+ "materials": "The respondent was randomly assigned to view one of 10 control items collected from the same mix of platforms as the study content. The item was presented as a headline accompanied by a picture or video, if applicable, in the style of content seen on social media. The respondent could not advance to the next screen for at least 15 seconds.",
+ "outcomes": {
+  "post_vax_index": {
+   "intro": "",
+   "items": [
+    {
+     "key": "post_future_vaccine",
+     "text": "Imagine that a new COVID-19 strain, the Omega variant, arises and achieves immune escape. Drug companies develop a new version of the COVID-19 vaccine that is effective against Omega. How likely would you be to get the new vaccine?",
+     "minimum": 0,
+     "maximum": 100,
+     "labels": [
+      [
+       0,
+       "Definitely No"
+      ],
+      [
+       100,
+       "Definitely Yes"
+      ]
+     ]
+    },
+    {
+     "key": "post_vaccine_willing",
+     "text": "How likely are you to get the current version of the COVID-19 vaccine?",
+     "minimum": 0,
+     "maximum": 100,
+     "labels": [
+      [
+       0,
+       "Definitely No"
+      ],
+      [
+       100,
+       "Definitely Yes"
+      ]
+     ]
+    },
+    {
+     "key": "post_booster_willing",
+     "text": "How likely are you to get a \"booster\" shot of the current version of the COVID-19 vaccine?",
+     "minimum": 0,
+     "maximum": 100,
+     "labels": [
+      [
+       0,
+       "Definitely No"
+      ],
+      [
+       100,
+       "Definitely Yes"
+      ]
+     ]
+    },
+    {
+     "key": "post_child_over5hyp",
+     "text": "Imagine that you had a child between 5 and 18 years old. How likely is it that you would vaccinate your child with the COVID-19 vaccine?",
+     "minimum": 0,
+     "maximum": 100,
+     "labels": [
+      [
+       0,
+       "Definitely No"
+      ],
+      [
+       100,
+       "Definitely Yes"
+      ]
+     ]
+    },
+    {
+     "key": "post_child_over5",
+     "text": "Consider your child between 5 and 18 years old. How likely is it that you would vaccinate your child with the COVID-19 vaccine?",
+     "minimum": 0,
+     "maximum": 100,
+     "labels": [
+      [
+       0,
+       "Definitely No"
+      ],
+      [
+       100,
+       "Definitely Yes"
+      ]
+     ]
+    },
+    {
+     "key": "post_child_under5",
+     "text": "Consider your child under 5 years old. How likely is it that you would vaccinate your child with the COVID-19 vaccine?",
+     "minimum": 0,
+     "maximum": 100,
+     "labels": [
+      [
+       0,
+       "Definitely No"
+      ],
+      [
+       100,
+       "Definitely Yes"
+      ]
+     ]
+    }
+   ],
+   "outro": ""
+  }
+ }
+}

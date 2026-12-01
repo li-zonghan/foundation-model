@@ -1,0 +1,315 @@
+{
+ "dataset": "climateLLM",
+ "profile": {
+  "labels": {
+   "Gender": {
+    "1": "Male",
+    "2": "Female",
+    "3": "Prefer not to say",
+    "4": "Non-binary/third gender/other"
+   },
+   "Education.2": {
+    "1": "primary education (0-6 years)",
+    "2": "secondary education (7-12 years)",
+    "3": "college/university education (13-16 years)",
+    "4": "advanced education (more than 17 years)",
+    "5": "unspecified education"
+   },
+   "Indirect_SES": {
+    "1": "Separate room for kitchen",
+    "2": "Washing machine",
+    "3": "Vacuum cleaner",
+    "4": "Freezer/deep freeze",
+    "5": "Personal computer",
+    "6": "Bathroom",
+    "7": "Television"
+   }
+  },
+  "questions": {
+   "MacArthur_SES": "Think of this ladder as representing where people stand in {country}. At the top of the ladder are the people who are the best off - those who have the most money, the most education, and the most respected jobs. At the bottom are those who have the least money, least education, the least respected jobs, or no job. The higher you are, the closer you are to the people at the top; the lower you are, the closer you are to the people at the very bottom. Where would you place yourself on this ladder relative to other people in {country}? (1-Bottom (worst off) to 10-Top (best off))",
+   "Politics2_1": "What is your political orientation for social issues? (0-Extremely liberal/left-wing to 100-Extremely conservative/right-wing)",
+   "Politics2_9": "What is your political orientation for economic issues? (0-Extremely liberal/left-wing to 100-Extremely conservative/right-wing)",
+   "PerceivedSciConsensu_1": "To the best of your knowledge, what percentage of climate scientists have concluded that human-caused climate change is happening? (0-100 Percentage)"
+  }
+ },
+ "outcomes": {
+  "belief": {
+   "intro": "How accurate do you think these statements are? Answer on a scale from 0 to 100, where 0 means \"not at all accurate\" and 100 means \"extremely accurate\".",
+   "items": [
+    {
+     "key": "Belief.in.CC_4",
+     "text": "Taking action to fight climate change is necessary to avoid a global catastrophe.",
+     "minimum": 0,
+     "maximum": 100,
+     "labels": [
+      [
+       0,
+       "not at all accurate"
+      ],
+      [
+       100,
+       "extremely accurate"
+      ]
+     ]
+    },
+    {
+     "key": "Belief.in.CC_1",
+     "text": "Human activities are causing climate change.",
+     "minimum": 0,
+     "maximum": 100,
+     "labels": [
+      [
+       0,
+       "not at all accurate"
+      ],
+      [
+       100,
+       "extremely accurate"
+      ]
+     ]
+    },
+    {
+     "key": "Belief.in.CC_2",
+     "text": "Climate change poses a serious threat to humanity.",
+     "minimum": 0,
+     "maximum": 100,
+     "labels": [
+      [
+       0,
+       "not at all accurate"
+      ],
+      [
+       100,
+       "extremely accurate"
+      ]
+     ]
+    },
+    {
+     "key": "Belief.in.CC_5",
+     "text": "Climate change is a global emergency.",
+     "minimum": 0,
+     "maximum": 100,
+     "labels": [
+      [
+       0,
+       "not at all accurate"
+      ],
+      [
+       100,
+       "extremely accurate"
+      ]
+     ]
+    }
+   ],
+   "outro": ""
+  },
+  "policy": {
+   "intro": "Many countries have introduced policies to help reduce carbon emissions and help to mitigate the climate crisis. This can include the implementation of laws and requirements which broadly aim to reduce various greenhouse gasses.\n\nPlease indicate your level of agreement with the following policy statements on a scale from 0 to 100, where 0 means \"not at all\", 50 means \"moderately\", and 100 means \"very much so\".",
+   "items": [
+    {
+     "key": "CC_policy_2",
+     "text": "Significantly expanding infrastructure for public transportation",
+     "minimum": 0,
+     "maximum": 100,
+     "labels": [
+      [
+       0,
+       "not at all"
+      ],
+      [
+       50,
+       "moderately"
+      ],
+      [
+       100,
+       "very much so"
+      ]
+     ],
+     "null_label": "does not apply to your situation"
+    },
+    {
+     "key": "CC_policy_7",
+     "text": "Protecting forested and land areas",
+     "minimum": 0,
+     "maximum": 100,
+     "labels": [
+      [
+       0,
+       "not at all"
+      ],
+      [
+       50,
+       "moderately"
+      ],
+      [
+       100,
+       "very much so"
+      ]
+     ],
+     "null_label": "does not apply to your situation"
+    },
+    {
+     "key": "CC_policy_3",
+     "text": "Increasing the number of charging stations for electric vehicles",
+     "minimum": 0,
+     "maximum": 100,
+     "labels": [
+      [
+       0,
+       "not at all"
+      ],
+      [
+       50,
+       "moderately"
+      ],
+      [
+       100,
+       "very much so"
+      ]
+     ],
+     "null_label": "does not apply to your situation"
+    },
+    {
+     "key": "CC_policy_8",
+     "text": "Investing more in green jobs and businesses",
+     "minimum": 0,
+     "maximum": 100,
+     "labels": [
+      [
+       0,
+       "not at all"
+      ],
+      [
+       50,
+       "moderately"
+      ],
+      [
+       100,
+       "very much so"
+      ]
+     ],
+     "null_label": "does not apply to your situation"
+    },
+    {
+     "key": "CC_policy_6",
+     "text": "Increasing taxes on airline companies to offset carbon emissions",
+     "minimum": 0,
+     "maximum": 100,
+     "labels": [
+      [
+       0,
+       "not at all"
+      ],
+      [
+       50,
+       "moderately"
+      ],
+      [
+       100,
+       "very much so"
+      ]
+     ],
+     "null_label": "does not apply to your situation"
+    },
+    {
+     "key": "CC_policy_10",
+     "text": "Increasing taxes on carbon intense foods (for example meat, and dairy)",
+     "minimum": 0,
+     "maximum": 100,
+     "labels": [
+      [
+       0,
+       "not at all"
+      ],
+      [
+       50,
+       "moderately"
+      ],
+      [
+       100,
+       "very much so"
+      ]
+     ],
+     "null_label": "does not apply to your situation"
+    },
+    {
+     "key": "CC_policy_1",
+     "text": "Raising carbon taxes on gas/fossil fuels/coal",
+     "minimum": 0,
+     "maximum": 100,
+     "labels": [
+      [
+       0,
+       "not at all"
+      ],
+      [
+       50,
+       "moderately"
+      ],
+      [
+       100,
+       "very much so"
+      ]
+     ],
+     "null_label": "does not apply to your situation"
+    },
+    {
+     "key": "CC_policy_5",
+     "text": "Increasing the use of sustainable energy such as wind and solar energy",
+     "minimum": 0,
+     "maximum": 100,
+     "labels": [
+      [
+       0,
+       "not at all"
+      ],
+      [
+       50,
+       "moderately"
+      ],
+      [
+       100,
+       "very much so"
+      ]
+     ],
+     "null_label": "does not apply to your situation"
+    },
+    {
+     "key": "CC_policy_9",
+     "text": "Introducing laws to keep waterways and oceans clean",
+     "minimum": 0,
+     "maximum": 100,
+     "labels": [
+      [
+       0,
+       "not at all"
+      ],
+      [
+       50,
+       "moderately"
+      ],
+      [
+       100,
+       "very much so"
+      ]
+     ],
+     "null_label": "does not apply to your situation"
+    }
+   ],
+   "outro": ""
+  },
+  "trees": {
+   "intro": "We would like you to complete a number identification task. Below, you see a series of two-digit numbers. You will need to identify the target numbers. Target numbers are all numbers that consist of an even first digit (i.e., 2, 4, 6, 8) and an odd second digit (i.e., 1, 3, 5, 7, 9). For example, \"25\" or \"83\" would be target numbers, but \"17\", \"42\", or \"56\" would not be target numbers.\nAs an example, you need to identify all numbers with an even first digit and an odd second digit from the following list:\n19 54 67 71 85 44 14 92 75 74 78 73 24 23 26 81 75 64\n\nDid you know that planting trees is one of the best ways to fight climate change? As trees grow, they remove carbon dioxide (a greenhouse gas) from the air. They store the carbon in the trees and soil, and then release oxygen into the air.\nIn the following pages, you will have the option to complete additional pages of the number-identification task. **For each page that you correctly complete, we will make a donation of one tree to the Eden Reforestation Project**, an organization that has planted over 830 million trees since its inauguration.\nPlease note, these trees **will actually be planted in the real world**. The more pages you complete, the more trees will be planted!\nIt is up to you to decide how much time and effort you want to invest in the task. There are a maximum of 8 pages that you can complete, and each page will contain 60 numbers.\n**For each page that you complete, one tree will be planted on your behalf.** This is completely voluntary and will not impact your compensation.",
+   "items": [
+    {
+     "key": "trees",
+     "text": "How many pages (0-8) would you realistically choose to complete?",
+     "minimum": 0,
+     "maximum": 8,
+     "labels": []
+    }
+   ],
+   "outro": ""
+  }
+ }
+}

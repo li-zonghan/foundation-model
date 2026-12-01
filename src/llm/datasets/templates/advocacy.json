@@ -1,0 +1,377 @@
+{
+ "dataset": "advocacy",
+ "profile": {
+  "Edu": {
+   "by_code": {
+    "1": "grade school/elementary education (0-6 years)",
+    "2": "high school education (7-12 years)",
+    "3": "college/university education (13-16 years)",
+    "4": "postgraduate education (more than 17 years; doctorate, medical degree, or similar)"
+   },
+   "text_column": "Education",
+   "by_text": {
+    "No formal education": "grade school/elementary education (0-6 years)",
+    "Less than a high school diploma": "high school education (7-12 years)",
+    "High school graduate - high school diploma or the equivalent (for example: GED)": "high school education (7-12 years)",
+    "Some college, but no degree": "college/university education (13-16 years)",
+    "Associate degree (for example: AA, AS)": "college/university education (13-16 years)",
+    "Bachelor's degree (for example: BA, AB, BS)": "college/university education (13-16 years)",
+    "Master's degree (for example: MA, MS, MEng, MEd, MSW, MBA)": "postgraduate education (more than 17 years; doctorate, medical degree, or similar)",
+    "Professional degree (for example: MD, DDS, DVM, LLB, JD)": "postgraduate education (more than 17 years; doctorate, medical degree, or similar)",
+    "Doctorate degree (for example: PhD, EdD)": "postgraduate education (more than 17 years; doctorate, medical degree, or similar)"
+   }
+  },
+  "Income": {
+   "by_code": {
+    "1": "Less than $10,000",
+    "2": "$10,000-$14,999",
+    "3": "$15,000-$24,999",
+    "4": "$25,000-$49,999",
+    "5": "$50,000-$99,999",
+    "6": "$100,000-$149,999",
+    "7": "$150,000-$199,999",
+    "8": "$200,000 or more"
+   },
+   "text_column": "Household Income",
+   "by_text": {
+    "Less than $10,000": "Less than $10,000",
+    "$10,000-$19,999": "$15,000-$24,999",
+    "$20,000-$29,999": "$25,000-$49,999",
+    "$30,000-$39,999": "$25,000-$49,999",
+    "$40,000-$49,999": "$25,000-$49,999",
+    "$50,000-$59,999": "$50,000-$99,999",
+    "$60,000-$69,999": "$50,000-$99,999",
+    "$70,000-$79,999": "$50,000-$99,999",
+    "$80,000-$89,999": "$50,000-$99,999",
+    "$90,000-$99,999": "$50,000-$99,999",
+    "$100,000-$124,999": "$100,000-$149,999",
+    "$125,000-$149,999": "$100,000-$149,999",
+    "$150,000-$174,999": "$150,000-$199,999",
+    "$175,000-$199,999": "$150,000-$199,999",
+    "$200,000-$224,999": "$200,000 or more",
+    "$225,000-$249,999": "$200,000 or more",
+    "$250,000 or more": "$200,000 or more"
+   }
+  },
+  "regions": [
+   "Northeast",
+   "Midwest",
+   "South",
+   "West"
+  ],
+  "questions": [
+   [
+    "Party",
+    "What political party do you identify with?"
+   ],
+   [
+    "Politics_Soc",
+    "What is your political orientation for social issues? (0-Extremely liberal/left-wing to 100-Extremely conservative/right-wing)"
+   ],
+   [
+    "Politics_Econ",
+    "What is your political orientation for economic issues? (0-Extremely liberal/left-wing to 100-Extremely conservative/right-wing)"
+   ],
+   [
+    "Income",
+    "What is your total yearly family/household income?"
+   ],
+   [
+    "MacArthur_SES",
+    "Where would you place yourself on this ladder? Please choose the rung where you think you stand at this time in your life relative to other people in the United States. (1-bottom, people are worst off to 10-top, people are best off)"
+   ]
+  ]
+ },
+ "materials": "You watched a five-minute instructional video demonstrating how to tie four simple knots.",
+ "outcomes": {
+  "newsletter": {
+   "intro": "Participants were given the option to sign up to the newsletters of two climate groups, 350.org and Citizens’ Climate Lobby. These newsletters were described as an opportunity to “learn about online campaigns, grassroots organizing, and mass public actions,” and an embedded subscription panel allowed participants to subscribe directly.",
+   "items": [
+    {
+     "key": "newsletter_350",
+     "text": "Did you sign up for the 350.com newsletter?",
+     "minimum": 0,
+     "maximum": 1,
+     "labels": [
+      [
+       0,
+       "No"
+      ],
+      [
+       1,
+       "Yes"
+      ]
+     ]
+    },
+    {
+     "key": "newsletter_ccl",
+     "text": "Did you sign up to the join the Citizens' Climate Lobby?",
+     "minimum": 0,
+     "maximum": 1,
+     "labels": [
+      [
+       0,
+       "No"
+      ],
+      [
+       1,
+       "Yes"
+      ]
+     ]
+    }
+   ],
+   "outro": ""
+  },
+  "video": {
+   "intro": "You watched a video titled “Broken Record: UNEP’s #EmissionsGap Report 2023,” published by the UN Environment Programme. The video highlighted the discrepancy between current global emission trajectories, based on national commitments, and the reductions required to limit global warming to 1.5 °C. It focused in particular on energy transitions in low- and middle-income countries and the role of carbon dioxide removal in bridging the emissions gap.",
+   "items": [
+    {
+     "key": "share_climate_information",
+     "text": "Are you willing to share this information on your social media?\nIf yes, please do it now, by copying and pasting this link: https://www.youtube.com/watch?v=NvNjz1dnwqQ",
+     "minimum": 0,
+     "maximum": 1,
+     "labels": [
+      [
+       0,
+       "No"
+      ],
+      [
+       1,
+       "Yes"
+      ]
+     ],
+     "null_label": "I don't have social media",
+     "label": "Are you willing to share this information on your social media?"
+    }
+   ],
+   "outro": ""
+  },
+  "petition": {
+   "intro": "You were shown an Environmental Defense Fund petition titled “Don’t pour more fuel on the fire. Reduce methane emissions!” and were given the option to sign it.",
+   "items": [
+    {
+     "key": "petition",
+     "text": "Did you sign the Environmental Defense Fund petition on the previous page?",
+     "minimum": 0,
+     "maximum": 1,
+     "labels": [
+      [
+       0,
+       "No"
+      ],
+      [
+       1,
+       "Yes"
+      ]
+     ]
+    }
+   ],
+   "outro": ""
+  },
+  "letter": {
+   "intro": "",
+   "items": [
+    {
+     "key": "letter",
+     "text": "What would you say to your representative about climate change? Here you have the opportunity to express your thoughts about climate change, which we will forward to your local government representative based on your zip code. By responding to the question below, you agree to have your response shared with an actual government representative.",
+     "minimum": 0,
+     "maximum": 1,
+     "labels": [
+      [
+       0,
+       "Did not complete"
+      ],
+      [
+       1,
+       "Completed"
+      ]
+     ],
+     "label": "Completed the letter to the representative"
+    }
+   ],
+   "outro": "The analyzed letter outcome is 1 when the person supplied at least 10 characters, did not provide only numerical digits, and expressed any opinion or clear thought about climate change regardless of whether it was supportive, dismissive, or neutral. Predict only whether the person completed this letter-writing behavior; do not generate the letter itself."
+  },
+  "march": {
+   "intro": "",
+   "items": [
+    {
+     "key": "march",
+     "text": "Do you commit to participating in climate demonstrations?",
+     "minimum": 0,
+     "maximum": 100,
+     "labels": [
+      [
+       0,
+       "Definitely not"
+      ],
+      [
+       100,
+       "Definitely yes"
+      ]
+     ]
+    }
+   ],
+   "outro": ""
+  },
+  "conversation": {
+   "intro": "",
+   "items": [
+    {
+     "key": "conversation",
+     "text": "Do you commit to initiating a conversation about climate change with close others?",
+     "minimum": 0,
+     "maximum": 100,
+     "labels": [
+      [
+       0,
+       "Definitely not"
+      ],
+      [
+       100,
+       "Definitely yes"
+      ]
+     ]
+    }
+   ],
+   "outro": ""
+  },
+  "pol_campaign": {
+   "intro": "",
+   "items": [
+    {
+     "key": "pol_campaign",
+     "text": "How willing or unwilling would you be to join a campaign to convince elected officials to take action to reduce global warming?",
+     "minimum": 0,
+     "maximum": 100,
+     "labels": [
+      [
+       0,
+       "Extremely unwilling"
+      ],
+      [
+       100,
+       "Extremely willing"
+      ]
+     ]
+    }
+   ],
+   "outro": ""
+  },
+  "pol_candidate": {
+   "intro": "",
+   "items": [
+    {
+     "key": "pol_candidate",
+     "text": "Do you commit to supporting political candidates that plan to take action to reduce climate change?",
+     "minimum": 0,
+     "maximum": 100,
+     "labels": [
+      [
+       0,
+       "Definitely not"
+      ],
+      [
+       100,
+       "Definitely yes"
+      ]
+     ],
+     "null_label": "Not Applicable / Not Eligible to Vote"
+    }
+   ],
+   "outro": ""
+  },
+  "bank": {
+   "intro": "Banks live and die on their reputations. Mass movements of money to fossil-free competitors puts those reputations at grave risk. By moving your money to a sustainable financial institution, you will: Send a message to your bank that it must defund fossil fuels; Join a fast-growing movement of consumers standing up for their future; Take a critical climate action with profound effects.\n\nYou checked the embedded Bank.Green panel to see whether your bank funds fossil fuels and to learn more about its practices. The bank-rating options were: Your bank is great | Your bank is good | Your bank is okay | Your money is funding the climate crisis | Your money is being used to fund the climate crisis at an alarming rate | Sorry, we don't know enough about your bank yet.",
+   "items": [
+    {
+     "key": "bank",
+     "text": "Do you commit to moving your money away from a bank that funds fossil fuels?",
+     "minimum": 0,
+     "maximum": 100,
+     "labels": [
+      [
+       0,
+       "Definitely not"
+      ],
+      [
+       100,
+       "Definitely yes"
+      ]
+     ],
+     "null_label": "the person's bank was already rated \"good\" or \"great\""
+    }
+   ],
+   "outro": ""
+  },
+  "donation": {
+   "intro": "For the next question, we would like you to allocate $10 between yourself and an environmental organization. We will randomly select 100 participants and actually implement their choices. You can give all of the money to the organization and keep none for yourself, or you can keep all the money for yourself and give none to the organization, or you can pick any split in between. If at least half of survey participants choose to allocate $5 or more to the environmental organization, we will double the total donation pool. Remember, 100 participants will have their choices realized as a cash bonus or as a real monetary donation.",
+   "items": [
+    {
+     "key": "donation",
+     "text": "Please choose how you would choose to allocate $10 if you are selected in the random draw. The amount should total to 10. - Environmental Organization",
+     "minimum": 0,
+     "maximum": 100,
+     "labels": [
+      [
+       0,
+       "$0"
+      ],
+      [
+       100,
+       "$10"
+      ]
+     ],
+     "integer": false,
+     "label": "Allocation of $10 to the environmental organization (0-100 transformation: dollars x 10)"
+    }
+   ],
+   "outro": "For this response only, use the requested 0-100 transformation: 0 means $0 and 100 means $10, with every original dollar amount multiplied by 10."
+  },
+  "flyless": {
+   "intro": "",
+   "items": [
+    {
+     "key": "flyless",
+     "text": "Do you commit to flying less (e.g., 1 less flight) this year?",
+     "minimum": 0,
+     "maximum": 100,
+     "labels": [
+      [
+       0,
+       "Definitely not"
+      ],
+      [
+       100,
+       "Definitely yes"
+      ]
+     ],
+     "null_label": "not applicable because the person already does not fly"
+    }
+   ],
+   "outro": ""
+  },
+  "lessbeef": {
+   "intro": "",
+   "items": [
+    {
+     "key": "lessbeef",
+     "text": "Do you commit to eating less red meat (e.g. swapping a meat-based meal for a vegetarian meal multiple times per week) this year?",
+     "minimum": 0,
+     "maximum": 100,
+     "labels": [
+      [
+       0,
+       "Definitely not"
+      ],
+      [
+       100,
+       "Definitely yes"
+      ]
+     ],
+     "null_label": "not applicable because the person already does not eat red meat"
+    }
+   ],
+   "outro": ""
+  }
+ }
+}

@@ -1,0 +1,921 @@
+{
+ "dataset": "climate3",
+ "profile": {
+  "questions": {
+   "gender": "What is your gender?",
+   "race_ethnicity": "What race/ethnicity or races/ethnicities do you consider yourself to be?",
+   "hispanic_latinx": "Do you identify as Hispanic or Latinx?",
+   "ses_income_household": "What was your total household income before taxes in the past 12 months?",
+   "ses_savings": "If you lost all household income, how long could you maintain your current address and standard of living?",
+   "ses_subjective": "Where would you place yourself on a ladder of socioeconomic standing in the United States, based on money, education, and jobs? (1 = bottom, 10 = top)",
+   "politics_affiliation": "Which U.S. political party are you affiliated with?",
+   "politics_ideology": "Where would you place yourself on the liberal–conservative scale?"
+  },
+  "labels": {
+   "politics_ideology": {
+    "1": "Extremely liberal",
+    "2": "Liberal",
+    "3": "Slightly liberal",
+    "4": "Moderate / middle of the road",
+    "5": "Slightly conservative",
+    "6": "Conservative",
+    "7": "Extremely conservative"
+   },
+   "politics_party": {
+    "1": "Strong Democrat",
+    "2": "Weak Democrat",
+    "3": "Independent leaning Democrat",
+    "4": "Independent",
+    "5": "Independent leaning Republican",
+    "6": "Weak Republican",
+    "7": "Strong Republican",
+    "8": "Something else (write-in below)",
+    "9": "Not applicable",
+    "10": "Don't know"
+   }
+  }
+ },
+ "materials": "In the next few tasks, we will ask you to respond to a series of questions about yourself, and your thoughts, feelings, and behavior.\n\nThere are no right or wrong answers and your answers will not be linked to you. Please answer as honestly as possible.",
+ "outcomes": {
+  "self_efficacy": {
+   "intro": "Please rate your agreement with the following statements.",
+   "items": [
+    {
+     "key": "self_efficacy_7",
+     "text": "The actions of individuals can make a positive difference in global climate change.",
+     "minimum": 1,
+     "maximum": 5,
+     "labels": [
+      [
+       1,
+       "Strongly disagree"
+      ],
+      [
+       2,
+       "Somewhat disagree"
+      ],
+      [
+       3,
+       "Neither agree nor disagree"
+      ],
+      [
+       4,
+       "Somewhat agree"
+      ],
+      [
+       5,
+       "Strongly agree"
+      ]
+     ]
+    },
+    {
+     "key": "self_efficacy_8",
+     "text": "We cannot do anything to stop global climate change.",
+     "minimum": 1,
+     "maximum": 5,
+     "labels": [
+      [
+       1,
+       "Strongly disagree"
+      ],
+      [
+       2,
+       "Somewhat disagree"
+      ],
+      [
+       3,
+       "Neither agree nor disagree"
+      ],
+      [
+       4,
+       "Somewhat agree"
+      ],
+      [
+       5,
+       "Strongly agree"
+      ]
+     ]
+    },
+    {
+     "key": "self_efficacy_9",
+     "text": "There are actions I can take to reduce the impact of climate change.",
+     "minimum": 1,
+     "maximum": 5,
+     "labels": [
+      [
+       1,
+       "Strongly disagree"
+      ],
+      [
+       2,
+       "Somewhat disagree"
+      ],
+      [
+       3,
+       "Neither agree nor disagree"
+      ],
+      [
+       4,
+       "Somewhat agree"
+      ],
+      [
+       5,
+       "Strongly agree"
+      ]
+     ]
+    },
+    {
+     "key": "self_efficacy_10",
+     "text": "It is a waste of time to work to solve environmental problems.",
+     "minimum": 1,
+     "maximum": 5,
+     "labels": [
+      [
+       1,
+       "Strongly disagree"
+      ],
+      [
+       2,
+       "Somewhat disagree"
+      ],
+      [
+       3,
+       "Neither agree nor disagree"
+      ],
+      [
+       4,
+       "Somewhat agree"
+      ],
+      [
+       5,
+       "Strongly agree"
+      ]
+     ]
+    }
+   ],
+   "outro": "",
+   "mean_label": "Self-efficacy score: mean of the four agreement items on the 1-5 scale, with the 2nd and 4th items reverse-coded (item-level answers are not available)"
+  },
+  "action_env_impact_mean": {
+   "intro": "In the next task, we will ask you about your attitudes and intentions regarding some actions that you could take to help reduce the impact of climate change.\n\nIf many people did this action more or less often, how much would it help to reduce the negative effects of climate change?",
+   "items": [
+    {
+     "key": "meat",
+     "text": "Eat beef or lamb (less often)",
+     "minimum": 1,
+     "maximum": 7,
+     "labels": [
+      [
+       1,
+       "No impact"
+      ],
+      [
+       2,
+       "Very little impact"
+      ],
+      [
+       3,
+       "Small impact"
+      ],
+      [
+       4,
+       "Moderate impact"
+      ],
+      [
+       5,
+       "Moderately large impact"
+      ],
+      [
+       6,
+       "Large impact"
+      ],
+      [
+       7,
+       "Very large impact"
+      ]
+     ]
+    },
+    {
+     "key": "vegetarian",
+     "text": "Eat vegetarian meals (more often)",
+     "minimum": 1,
+     "maximum": 7,
+     "labels": [
+      [
+       1,
+       "No impact"
+      ],
+      [
+       2,
+       "Very little impact"
+      ],
+      [
+       3,
+       "Small impact"
+      ],
+      [
+       4,
+       "Moderate impact"
+      ],
+      [
+       5,
+       "Moderately large impact"
+      ],
+      [
+       6,
+       "Large impact"
+      ],
+      [
+       7,
+       "Very large impact"
+      ]
+     ]
+    },
+    {
+     "key": "vegan",
+     "text": "Eat vegan meals (more often)",
+     "minimum": 1,
+     "maximum": 7,
+     "labels": [
+      [
+       1,
+       "No impact"
+      ],
+      [
+       2,
+       "Very little impact"
+      ],
+      [
+       3,
+       "Small impact"
+      ],
+      [
+       4,
+       "Moderate impact"
+      ],
+      [
+       5,
+       "Moderately large impact"
+      ],
+      [
+       6,
+       "Large impact"
+      ],
+      [
+       7,
+       "Very large impact"
+      ]
+     ]
+    },
+    {
+     "key": "car",
+     "text": "Drive a vehicle that uses gas or diesel fuel (less often)",
+     "minimum": 1,
+     "maximum": 7,
+     "labels": [
+      [
+       1,
+       "No impact"
+      ],
+      [
+       2,
+       "Very little impact"
+      ],
+      [
+       3,
+       "Small impact"
+      ],
+      [
+       4,
+       "Moderate impact"
+      ],
+      [
+       5,
+       "Moderately large impact"
+      ],
+      [
+       6,
+       "Large impact"
+      ],
+      [
+       7,
+       "Very large impact"
+      ]
+     ]
+    },
+    {
+     "key": "flights",
+     "text": "Fly by airplane (less often)",
+     "minimum": 1,
+     "maximum": 7,
+     "labels": [
+      [
+       1,
+       "No impact"
+      ],
+      [
+       2,
+       "Very little impact"
+      ],
+      [
+       3,
+       "Small impact"
+      ],
+      [
+       4,
+       "Moderate impact"
+      ],
+      [
+       5,
+       "Moderately large impact"
+      ],
+      [
+       6,
+       "Large impact"
+      ],
+      [
+       7,
+       "Very large impact"
+      ]
+     ]
+    },
+    {
+     "key": "recycle",
+     "text": "Put recyclable waste in the recycling bin instead of the trash (more often)",
+     "minimum": 1,
+     "maximum": 7,
+     "labels": [
+      [
+       1,
+       "No impact"
+      ],
+      [
+       2,
+       "Very little impact"
+      ],
+      [
+       3,
+       "Small impact"
+      ],
+      [
+       4,
+       "Moderate impact"
+      ],
+      [
+       5,
+       "Moderately large impact"
+      ],
+      [
+       6,
+       "Large impact"
+      ],
+      [
+       7,
+       "Very large impact"
+      ]
+     ]
+    },
+    {
+     "key": "contact",
+     "text": "Contact your local or national representatives to ask them to address climate change (more often)",
+     "minimum": 1,
+     "maximum": 7,
+     "labels": [
+      [
+       1,
+       "No impact"
+      ],
+      [
+       2,
+       "Very little impact"
+      ],
+      [
+       3,
+       "Small impact"
+      ],
+      [
+       4,
+       "Moderate impact"
+      ],
+      [
+       5,
+       "Moderately large impact"
+      ],
+      [
+       6,
+       "Large impact"
+      ],
+      [
+       7,
+       "Very large impact"
+      ]
+     ]
+    },
+    {
+     "key": "petition",
+     "text": "Sign petitions for local or national policies that address climate change (more often)",
+     "minimum": 1,
+     "maximum": 7,
+     "labels": [
+      [
+       1,
+       "No impact"
+      ],
+      [
+       2,
+       "Very little impact"
+      ],
+      [
+       3,
+       "Small impact"
+      ],
+      [
+       4,
+       "Moderate impact"
+      ],
+      [
+       5,
+       "Moderately large impact"
+      ],
+      [
+       6,
+       "Large impact"
+      ],
+      [
+       7,
+       "Very large impact"
+      ]
+     ]
+    },
+    {
+     "key": "volunteer",
+     "text": "Volunteer for organizations or political candidates that aim to address climate change (more often)",
+     "minimum": 1,
+     "maximum": 7,
+     "labels": [
+      [
+       1,
+       "No impact"
+      ],
+      [
+       2,
+       "Very little impact"
+      ],
+      [
+       3,
+       "Small impact"
+      ],
+      [
+       4,
+       "Moderate impact"
+      ],
+      [
+       5,
+       "Moderately large impact"
+      ],
+      [
+       6,
+       "Large impact"
+      ],
+      [
+       7,
+       "Very large impact"
+      ]
+     ]
+    },
+    {
+     "key": "donate",
+     "text": "Donate money to organizations or political candidates that aim to address climate change (more often)",
+     "minimum": 1,
+     "maximum": 7,
+     "labels": [
+      [
+       1,
+       "No impact"
+      ],
+      [
+       2,
+       "Very little impact"
+      ],
+      [
+       3,
+       "Small impact"
+      ],
+      [
+       4,
+       "Moderate impact"
+      ],
+      [
+       5,
+       "Moderately large impact"
+      ],
+      [
+       6,
+       "Large impact"
+      ],
+      [
+       7,
+       "Very large impact"
+      ]
+     ]
+    },
+    {
+     "key": "energy",
+     "text": "Pay for renewable energy to power my home (more often)",
+     "minimum": 1,
+     "maximum": 7,
+     "labels": [
+      [
+       1,
+       "No impact"
+      ],
+      [
+       2,
+       "Very little impact"
+      ],
+      [
+       3,
+       "Small impact"
+      ],
+      [
+       4,
+       "Moderate impact"
+      ],
+      [
+       5,
+       "Moderately large impact"
+      ],
+      [
+       6,
+       "Large impact"
+      ],
+      [
+       7,
+       "Very large impact"
+      ]
+     ]
+    },
+    {
+     "key": "conversations",
+     "text": "Talk to friends, family, or colleagues about climate change (more often)",
+     "minimum": 1,
+     "maximum": 7,
+     "labels": [
+      [
+       1,
+       "No impact"
+      ],
+      [
+       2,
+       "Very little impact"
+      ],
+      [
+       3,
+       "Small impact"
+      ],
+      [
+       4,
+       "Moderate impact"
+      ],
+      [
+       5,
+       "Moderately large impact"
+      ],
+      [
+       6,
+       "Large impact"
+      ],
+      [
+       7,
+       "Very large impact"
+      ]
+     ]
+    }
+   ],
+   "outro": ""
+  },
+  "petition_any_signed": {
+   "intro": "In the next few pages, you will see three real petitions (from change.org) related to climate change issues.\n\nWe will ask you some questions about your attitudes toward these petitions. If you would like to sign a petition or learn more about a given issue, you may click on the links provided. Links will open in a new tab. Viewing or signing the petitions on change.org is optional.\n\nIn this task, you will not be penalized for leaving the task window if you choose to click on a petition link.",
+   "items": [
+    {
+     "key": "petition_1",
+     "context": "Big Cypress, the United States' first national preserve, protects over 700,000 acres of wetlands that allow the flow of clean water into the Everglades and critical estuaries along the Florida coast.\n\nBurnett Oil Company has been seeking approval for new permits to develop oil infrastructure that would allow the company to construct oil wells and access roads to facilitate new oil drilling in the Cypress wetlands.\n\nThe effects of further oil development of Big Cypress include damage to wetlands (an important carbon sink), local wildlife, aquifers that provide clean drinking water, and cultural/educational resources and values. Not to mention the unequivocal contribution to greenhouse gas emissions and climate change, a problem that threatens the well being of countless species and billions of people all over the world including millions across coastal Florida.\n\nSign this petition to block these efforts by the Burnett Oil Company and keep the oil in the ground, now and always.\nPetition link: https://www.change.org/p/call-on-the-national-parks-service-department-of-the-interior-environmental-protection-agency-and-desantis-administration-to-stop-oil-drilling-in-big-cypress-national-preserve\n\nIf you would like to sign this petition or learn more about the issue, you may click on the link below.\n\nThe link opens in a new tab. You will not be penalized for leaving the task window on this page.\n\nClick here to view the petition on change.org",
+     "text": "Did you sign this petition on change.org?",
+     "label": "Petition \"call on the national parks service department of the interior environmental protection agency and desantis administration to stop oil drilling in big cypress national preserve\" (change.org) - Did you sign this petition?",
+     "minimum": 1,
+     "maximum": 4,
+     "labels": [
+      [
+       1,
+       "Yes"
+      ],
+      [
+       2,
+       "No, but I plan to sign it later"
+      ],
+      [
+       3,
+       "No, I do not plan to sign it"
+      ],
+      [
+       4,
+       "No, I am unsure if I will sign it"
+      ]
+     ]
+    },
+    {
+     "key": "petition_2",
+     "context": "We are living through a climate emergency that’s worsening each day. Sea ice is melting, oceans are rising while fatal wildfires, heat waves, and hurricanes are becoming the norm. Our planet is approaching a critical threshold and the stakes couldn’t be higher.\n\nThe last seven years have been the warmest on record — we cannot allow this trend to continue. Now is the time to tackle the climate crisis head on, before it’s too late.\n\nOfficially declaring the climate crisis a national emergency would unlock the tools needed to steer the economy away from fossil-fueled climate catastrophe toward a sustainable, just future.\n\nA climate emergency declaration would also empower Biden to address the main driver of global warming — fossil fuel production — by reinstating the ban on crude-oil exports, lifted by Congress in 2015 after four decades.\n\nTake action now: Sign the petition to urge President Biden to declare a national climate emergency.\nPetition link: https://www.change.org/p/president-biden-declare-a-climate-emergency-now-7bfa6823-78e9-4a9c-a998-f8b2666b2d32\n\nIf you would like to sign this petition or learn more about the issue, you may click on the link below.\n\nThe link opens in a new tab. You will not be penalized for leaving the task window on this page.\n\nClick here to view the petition on change.org",
+     "text": "Did you sign this petition on change.org?",
+     "label": "Petition \"president biden declare a climate emergency now\" (change.org) - Did you sign this petition?",
+     "minimum": 1,
+     "maximum": 4,
+     "labels": [
+      [
+       1,
+       "Yes"
+      ],
+      [
+       2,
+       "No, but I plan to sign it later"
+      ],
+      [
+       3,
+       "No, I do not plan to sign it"
+      ],
+      [
+       4,
+       "No, I am unsure if I will sign it"
+      ]
+     ]
+    },
+    {
+     "key": "petition_3",
+     "context": "We are writing to express our concerns about the General Management Plan Amendment under consideration for Point Reyes National Seashore and Golden Gate National Recreation Area (GGNRA), two national parks in Marin County, California.\n\nClimate change, the accelerating loss of species, diminishing fresh water supplies, polluted marine environments, and decreasing demand for beef and dairy products deserve careful consideration before recommitting some 28,000 acres of national parkland to private, extractive use.\n\nWe object to any conversion of Point Reyes National Seashore lands to row crops, which would degrade wildlife habitat and water quality in the park and prevent public access. We also oppose the expansion of commercial livestock farming to introduce sheep, goats, pigs, turkeys or chickens, which would create conflicts with predators and pressure to kill bobcats, coyotes and foxes.\n\nThe Park Service’s amendment to the General Management Plan should prioritize protecting the native wildlife and natural values of Point Reyes National Seashore.\nPetition link: https://www.change.org/p/u-s-national-park-services-protect-and-restore-wildlife-at-point-reyes-national-seashore\n\nIf you would like to sign this petition or learn more about the issue, you may click on the link below.\n\nThe link opens in a new tab. You will not be penalized for leaving the task window on this page.\n\nClick here to view the petition on change.org",
+     "text": "Did you sign this petition on change.org?",
+     "label": "Petition \"u s national park services protect and restore wildlife at point reyes national seashore\" (change.org) - Did you sign this petition?",
+     "minimum": 1,
+     "maximum": 4,
+     "labels": [
+      [
+       1,
+       "Yes"
+      ],
+      [
+       2,
+       "No, but I plan to sign it later"
+      ],
+      [
+       3,
+       "No, I do not plan to sign it"
+      ],
+      [
+       4,
+       "No, I am unsure if I will sign it"
+      ]
+     ]
+    },
+    {
+     "key": "petition_4",
+     "context": "We, Target customers, ask Target to eliminate plastic bags.\n\nWe understand this won’t be convenient to us, but it is time to act. For those of us who also shop at Costco or IKEA, we know we can survive without plastic bags.\n\n2 million single-use plastic bags are consumed every minute. These bags often wind up in waterways and our landscape, degrading water and soil as they break down into tiny toxic bits. These bags have a massive carbon footprint.\n\nSwitching to paper is not the answer. The carbon footprint of paper bags is even bigger. Paper production uses trees that could instead be absorbing carbon dioxide, releases more greenhouse gases, takes 3 times the amount of water, and results in 50 times more water pollutants. We can bring our own bags.\n\nWe want Target to act swiftly. Target’s plastic bags are choking the earth.\nPetition link: https://www.change.org/p/target-stop-filling-the-world-with-plastic-bags?source_location=topic_page\n\nIf you would like to sign this petition or learn more about the issue, you may click on the link below.\n\nThe link opens in a new tab. You will not be penalized for leaving the task window on this page.\n\nClick here to view the petition on change.org",
+     "text": "Did you sign this petition on change.org?",
+     "label": "Petition \"target stop filling the world with plastic bags\" (change.org) - Did you sign this petition?",
+     "minimum": 1,
+     "maximum": 4,
+     "labels": [
+      [
+       1,
+       "Yes"
+      ],
+      [
+       2,
+       "No, but I plan to sign it later"
+      ],
+      [
+       3,
+       "No, I do not plan to sign it"
+      ],
+      [
+       4,
+       "No, I am unsure if I will sign it"
+      ]
+     ]
+    },
+    {
+     "key": "petition_5",
+     "context": "The time has come for the US government and the world to enact immediate and highly effective change in the legal systems to stop the current environmental impact of people and corporations and prevent future harm as well. I want to call on large corporations, which are known to be the largest contributors by far to climate change, and the entire US government as a whole.\n\nThe most effective courses of action from reliable, scientific sources include:\n\n- Banning wasteful products that significantly impact general pollution, chemical pollution, and landfills.\n\n- Taxing corporations on CO2 output to encourage a decrease in harmful emissions AND to make other, CLEANER forms of energy more economically competitive, affordable, and practical.\n\n- Hold corporations highly responsible for FIXING damage to the environment that they have already done and PREVENTING further damage.\n\n- Regulate the production of red meat to decrease the amount of carbon emissions and animal cruelty.\nPetition link: https://www.change.org/p/president-biden-make-effective-changes-against-climate-change-in-the-us?source_location=topic_page\n\nIf you would like to sign this petition or learn more about the issue, you may click on the link below.\n\nThe link opens in a new tab. You will not be penalized for leaving the task window on this page.\n\nClick here to view the petition on change.org",
+     "text": "Did you sign this petition on change.org?",
+     "label": "Petition \"president biden make effective changes against climate change in the us\" (change.org) - Did you sign this petition?",
+     "minimum": 1,
+     "maximum": 4,
+     "labels": [
+      [
+       1,
+       "Yes"
+      ],
+      [
+       2,
+       "No, but I plan to sign it later"
+      ],
+      [
+       3,
+       "No, I do not plan to sign it"
+      ],
+      [
+       4,
+       "No, I am unsure if I will sign it"
+      ]
+     ]
+    },
+    {
+     "key": "petition_6",
+     "context": "The fishing industry contributes to far more unnecessary deaths of whales, dolphins, turtles, and seals than plastic waste alone.\n\nDue to overfishing, fishing gear waste, and bycatch (catching these sea animals in their nets) they are cruelly ending the lives of these creatures and depleting the eco systems which maintain a healthy ocean, climate, and planet for humans, animals, and all living things to survive.\n\nThere is not enough regulation and enforcement to protect the ocean life. There is no guarantee to consumers, that the seafood they purchase was responsibly sourced.\n\nWe need regulations in place and enforcement of responsible fishing. We also need to reduce or stop seafood consumption to allow fish to re-populate and support a sustainable ocean ecosystem.\nPetition link: https://www.change.org/p/save-our-ocean-life?source_location=topic_page\n\nIf you would like to sign this petition or learn more about the issue, you may click on the link below.\n\nThe link opens in a new tab. You will not be penalized for leaving the task window on this page.\n\nClick here to view the petition on change.org",
+     "text": "Did you sign this petition on change.org?",
+     "label": "Petition \"save our ocean life\" (change.org) - Did you sign this petition?",
+     "minimum": 1,
+     "maximum": 4,
+     "labels": [
+      [
+       1,
+       "Yes"
+      ],
+      [
+       2,
+       "No, but I plan to sign it later"
+      ],
+      [
+       3,
+       "No, I do not plan to sign it"
+      ],
+      [
+       4,
+       "No, I am unsure if I will sign it"
+      ]
+     ]
+    },
+    {
+     "key": "petition_7",
+     "context": "Transportation is largest contributor of greenhouse gas emissions in the United States, and over 90% of the fuel used to power our transportation is petroleum-based. This means that the transportation industry is a serious threat to our climate and poses risks to human health.\n\nHeavy-duty vehicles (trucks, buses) generate more than 25% of transportation emissions but only make up 5% of all vehicles on the road. Mitigating heavy-duty vehicle pollution is critical to our air quality and future climate.\n\nConsumers have the right to know what emissions are associated with the transportation of goods and services. As consumers, our voices have the power to push companies to take responsibility for their climate contributions and make a conscious effort to provide consumers with more sustainable options for product transportation.\n\nTake action to urge corporations to include GHG emissions labels on their products and shipping options so that consumers can be empowered to make the environmentally responsible choice!\nPetition link: https://www.change.org/p/amazon-greenhouse-gas-transparency-campaign?source_location=topic_page\n\nIf you would like to sign this petition or learn more about the issue, you may click on the link below.\n\nThe link opens in a new tab. You will not be penalized for leaving the task window on this page.\n\nClick here to view the petition on change.org",
+     "text": "Did you sign this petition on change.org?",
+     "label": "Petition \"amazon greenhouse gas transparency campaign\" (change.org) - Did you sign this petition?",
+     "minimum": 1,
+     "maximum": 4,
+     "labels": [
+      [
+       1,
+       "Yes"
+      ],
+      [
+       2,
+       "No, but I plan to sign it later"
+      ],
+      [
+       3,
+       "No, I do not plan to sign it"
+      ],
+      [
+       4,
+       "No, I am unsure if I will sign it"
+      ]
+     ]
+    },
+    {
+     "key": "petition_8",
+     "context": "Stop logging our public forests!\n\nHalt the ongoing aggressive logging and clear cutting of our public forest land in Western New York.\n\nIf you care about our public lands, NOW is the time to stop them. If not, our forests will be gone. In this time of Global Climate Crisis, we need these forests more than ever for carbon sequestration and a healthy planet.\n\nThese aggressive logging practices harm forest ecology, wildlife habitat, species diversity, air quality/oxygen production, carbon sequestration, water quality/sedimentation, soil stability, tourism, and recreation.\n\nTime is of the essence. These trees are being taken out fast. If you are a lover of nature or just disagree with the aggressive logging decisions made by our government employees, make your VOICE heard. Please sign this Petition demanding the NYS DEC and Region 9 County governments halt logging of our public State and County forest lands.\nPetition link: https://www.change.org/p/stop-the-destruction-of-our-public-forests-in-western-new-york-state?source_location=topic_page\n\nIf you would like to sign this petition or learn more about the issue, you may click on the link below.\n\nThe link opens in a new tab. You will not be penalized for leaving the task window on this page.\n\nClick here to view the petition on change.org",
+     "text": "Did you sign this petition on change.org?",
+     "label": "Petition \"stop the destruction of our public forests in western new york state\" (change.org) - Did you sign this petition?",
+     "minimum": 1,
+     "maximum": 4,
+     "labels": [
+      [
+       1,
+       "Yes"
+      ],
+      [
+       2,
+       "No, but I plan to sign it later"
+      ],
+      [
+       3,
+       "No, I do not plan to sign it"
+      ],
+      [
+       4,
+       "No, I am unsure if I will sign it"
+      ]
+     ]
+    },
+    {
+     "key": "petition_9",
+     "context": "I was born and raised in Michigan, and I’ve lived my entire life surrounded by the Great Lakes. These waters are the backbone of our state and the surrounding area.\n\nBut our Great Lakes are in danger. Enbridge’s Line 5 Oil Pipeline includes four miles underwater in the Straits of Mackinaw, meaning that we are one rupture away from millions of gallons of oil polluting all five Great Lakes within 24 hours - 21% of the world's fresh water. Line 5 has already had over 30 leaks in the past 50 years. The risk is unacceptable.\n\nIn November 2021, the Biden Administration stated that they had no plans to take action. We need to change his mind. President Biden must use his executive powers to stand with Indigenous people and the broader environmental movement by shutting down the Line 5 Oil Pipeline.\n\nSign this petition now to protect the Great Lakes.\nPetition link: https://www.change.org/p/demand-that-president-biden-shuts-down-the-line-5-oil-pipeline?source_location=topic_page\n\nIf you would like to sign this petition or learn more about the issue, you may click on the link below.\n\nThe link opens in a new tab. You will not be penalized for leaving the task window on this page.\n\nClick here to view the petition on change.org",
+     "text": "Did you sign this petition on change.org?",
+     "label": "Petition \"demand that president biden shuts down the line 5 oil pipeline\" (change.org) - Did you sign this petition?",
+     "minimum": 1,
+     "maximum": 4,
+     "labels": [
+      [
+       1,
+       "Yes"
+      ],
+      [
+       2,
+       "No, but I plan to sign it later"
+      ],
+      [
+       3,
+       "No, I do not plan to sign it"
+      ],
+      [
+       4,
+       "No, I am unsure if I will sign it"
+      ]
+     ]
+    },
+    {
+     "key": "petition_10",
+     "context": "Calling upon all Global leaders, education heads and youth,\n\nIn the buildup to #COP28, we need to integrate climate change into education. Without foundational literacy and numeracy there is no education. And without an education, there is no response to the greatest challenge of our times, climate change.\n\nWe need a green education for all—an education that is itself low-carbon, and also teaches how to live a low-carbon life.\n\nWe call upon global leaders to implement a three-point action plan:\n\n1. Give climate and literacy top priority. This means investing significant resources in decarbonizing the economy and building an education for all.\n\n2. Adopt the Accelerating Learning for All (ALfA) program. ALfA is a low carbon education which also teaches the basics of climate science using short stories and role plays.\n\n3. Commit to Systemic Change. Support a green education agenda at COP28 – advocate for all countries to make climate change a central component in their curriculum.\nPetition link: https://www.change.org/p/education-for-climate-change?source_location=search\n\nIf you would like to sign this petition or learn more about the issue, you may click on the link below.\n\nThe link opens in a new tab. You will not be penalized for leaving the task window on this page.\n\nClick here to view the petition on change.org",
+     "text": "Did you sign this petition on change.org?",
+     "label": "Petition \"education for climate change\" (change.org) - Did you sign this petition?",
+     "minimum": 1,
+     "maximum": 4,
+     "labels": [
+      [
+       1,
+       "Yes"
+      ],
+      [
+       2,
+       "No, but I plan to sign it later"
+      ],
+      [
+       3,
+       "No, I do not plan to sign it"
+      ],
+      [
+       4,
+       "No, I am unsure if I will sign it"
+      ]
+     ]
+    }
+   ],
+   "outro": "",
+   "answer_codes": {
+    "yes": 1,
+    "no_later": 2,
+    "no": 3,
+    "no_unsure": 4
+   }
+  },
+  "donated": {
+   "intro": "",
+   "items": [
+    {
+     "key": "donation_dollars",
+     "text": "In the past year, approximately how much money (in U.S. dollars), if any, did you donate to organizations or candidates that aim to address climate change?\n\nIf you did not donate in the past year, enter zero. Please enter a number with no other characters.",
+     "label": "In the past year, approximately how much money (in U.S. dollars), if any, did you donate to organizations or candidates that aim to address climate change?",
+     "minimum": 0,
+     "integer": false
+    }
+   ],
+   "outro": ""
+  },
+  "climate_cause_human_majority": {
+   "intro": "",
+   "items": [
+    {
+     "key": "climate_change_cause",
+     "text": "Thinking about the causes of climate change, which (if any) of the following best describes your opinion?",
+     "minimum": 0,
+     "maximum": 5,
+     "labels": [
+      [
+       1,
+       "Entirely natural processes"
+      ],
+      [
+       2,
+       "Mostly natural processes"
+      ],
+      [
+       3,
+       "Equally human and natural processes"
+      ],
+      [
+       4,
+       "Mostly human processes"
+      ],
+      [
+       5,
+       "Entirely human processes"
+      ],
+      [
+       0,
+       "I think there is no such thing as climate change"
+      ]
+     ]
+    }
+   ],
+   "outro": ""
+  }
+ }
+}

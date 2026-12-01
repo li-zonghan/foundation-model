@@ -1,0 +1,728 @@
+{
+ "dataset": "depression",
+ "profile": {
+  "reported": {
+   "Race": "race",
+   "Ethnicity": "Hispanic/Latino ethnicity",
+   "Household Income": "household income",
+   "Relationship/Marital Status": "relationship/marital status",
+   "Employment Status": "employment status",
+   "Political Party": "political party"
+  },
+  "questions": {
+   "disability": "Do you have a disability or chronic health condition?",
+   "struggle_w_dep": "Do you identify as someone who struggles with depression?",
+   "Social ladder": "Above is a ladder that represents where people stand in a society. At the top of the ladder are the people who are the best off, those who have the most money, most education, and best jobs. At the bottom are the people who are the worst off, those who have the least money, least education, worst jobs, or no job. Please mark below the number that best represents where you think you stand on the ladder. (1 = bottom, 10 = top)",
+   "how_long_depressed": "For how many years have you been struggling with depression? Please respond with numeric digits (e.g., 2.5 or 8).",
+   "help4mental": "Have you accessed any of the following sources of support for your mental health in the past month? (select all that are true)"
+  },
+  "depression_labels": {
+   "1": "No",
+   "2": "Yes"
+  },
+  "support_options": {
+   "A therapist; coach; or social worker (in person or online)": "A therapist, coach, or social worker (in person or online)",
+   "A medical doctor (including psychiatrists)": "A medical doctor (including psychiatrists)",
+   "An online mental health app": "An online mental health app",
+   "An online mental health support resource": "An online mental health support resource",
+   "Another mental health resource (a book or video)": "Another mental health resource (a book or video)",
+   "A support group (in person or online)": "A support group (in person or online)",
+   "Phone or text support": "Phone or text support",
+   "Other (enter text)": "Other (enter text)",
+   "I have not accessed any formal supports for mental health": "I have not accessed any formal supports for mental health"
+  }
+ },
+ "materials": "",
+ "outcomes": {
+  "phq9": {
+   "intro": "You answered these questions just a few minutes ago, but for our study we need to ask them again, please pardon the repetition! Over the last 2 weeks, how often have you been bothered by any of the following problems?",
+   "items": [
+    {
+     "key": "phq9_1",
+     "text": "Little interest or pleasure in doing things",
+     "minimum": 0,
+     "maximum": 3,
+     "labels": [
+      [
+       0,
+       "Not at all"
+      ],
+      [
+       1,
+       "Several days"
+      ],
+      [
+       2,
+       "More than half the days"
+      ],
+      [
+       3,
+       "Nearly every day"
+      ]
+     ]
+    },
+    {
+     "key": "phq9_2",
+     "text": "Feeling down, depressed, or hopeless",
+     "minimum": 0,
+     "maximum": 3,
+     "labels": [
+      [
+       0,
+       "Not at all"
+      ],
+      [
+       1,
+       "Several days"
+      ],
+      [
+       2,
+       "More than half the days"
+      ],
+      [
+       3,
+       "Nearly every day"
+      ]
+     ]
+    },
+    {
+     "key": "phq9_3",
+     "text": "Trouble falling or staying asleep, or sleeping too much",
+     "minimum": 0,
+     "maximum": 3,
+     "labels": [
+      [
+       0,
+       "Not at all"
+      ],
+      [
+       1,
+       "Several days"
+      ],
+      [
+       2,
+       "More than half the days"
+      ],
+      [
+       3,
+       "Nearly every day"
+      ]
+     ]
+    },
+    {
+     "key": "phq9_4",
+     "text": "Feeling tired or having little energy",
+     "minimum": 0,
+     "maximum": 3,
+     "labels": [
+      [
+       0,
+       "Not at all"
+      ],
+      [
+       1,
+       "Several days"
+      ],
+      [
+       2,
+       "More than half the days"
+      ],
+      [
+       3,
+       "Nearly every day"
+      ]
+     ]
+    },
+    {
+     "key": "phq9_5",
+     "text": "Poor appetite or overeating",
+     "minimum": 0,
+     "maximum": 3,
+     "labels": [
+      [
+       0,
+       "Not at all"
+      ],
+      [
+       1,
+       "Several days"
+      ],
+      [
+       2,
+       "More than half the days"
+      ],
+      [
+       3,
+       "Nearly every day"
+      ]
+     ]
+    },
+    {
+     "key": "phq9_6",
+     "text": "Feeling bad about yourself -- or that you are a failure or have let yourself or your family down",
+     "minimum": 0,
+     "maximum": 3,
+     "labels": [
+      [
+       0,
+       "Not at all"
+      ],
+      [
+       1,
+       "Several days"
+      ],
+      [
+       2,
+       "More than half the days"
+      ],
+      [
+       3,
+       "Nearly every day"
+      ]
+     ]
+    },
+    {
+     "key": "phq9_7",
+     "text": "Trouble concentrating on things, such as reading the newspaper or watching television",
+     "minimum": 0,
+     "maximum": 3,
+     "labels": [
+      [
+       0,
+       "Not at all"
+      ],
+      [
+       1,
+       "Several days"
+      ],
+      [
+       2,
+       "More than half the days"
+      ],
+      [
+       3,
+       "Nearly every day"
+      ]
+     ]
+    },
+    {
+     "key": "phq9_8",
+     "text": "Moving or speaking so slowly that other people could have noticed. Or the opposite -- being so fidgety or restless that you have been moving around a lot more than usual",
+     "minimum": 0,
+     "maximum": 3,
+     "labels": [
+      [
+       0,
+       "Not at all"
+      ],
+      [
+       1,
+       "Several days"
+      ],
+      [
+       2,
+       "More than half the days"
+      ],
+      [
+       3,
+       "Nearly every day"
+      ]
+     ]
+    },
+    {
+     "key": "phq9_9",
+     "text": "Thoughts that you would be better off dead, or of hurting yourself",
+     "minimum": 0,
+     "maximum": 3,
+     "labels": [
+      [
+       0,
+       "Not at all"
+      ],
+      [
+       1,
+       "Several days"
+      ],
+      [
+       2,
+       "More than half the days"
+      ],
+      [
+       3,
+       "Nearly every day"
+      ]
+     ]
+    }
+   ],
+   "outro": ""
+  },
+  "pathways": {
+   "intro": "Please select the response that best describes how you think about yourself right now. Focus on yourself and what is going on in your life at this moment.",
+   "items": [
+    {
+     "key": "agency_q1",
+     "text": "If I should find myself in a jam, I could think of many ways to get out of it",
+     "minimum": 1,
+     "maximum": 8,
+     "labels": [
+      [
+       1,
+       "Definitely false"
+      ],
+      [
+       2,
+       "Mostly false"
+      ],
+      [
+       3,
+       "Somewhat false"
+      ],
+      [
+       4,
+       "Slightly false"
+      ],
+      [
+       5,
+       "Slightly true"
+      ],
+      [
+       6,
+       "Somewhat true"
+      ],
+      [
+       7,
+       "Mostly true"
+      ],
+      [
+       8,
+       "Definitely true"
+      ]
+     ]
+    },
+    {
+     "key": "agency_q2",
+     "text": "There are lots of ways around any problem that I am facing now",
+     "minimum": 1,
+     "maximum": 8,
+     "labels": [
+      [
+       1,
+       "Definitely false"
+      ],
+      [
+       2,
+       "Mostly false"
+      ],
+      [
+       3,
+       "Somewhat false"
+      ],
+      [
+       4,
+       "Slightly false"
+      ],
+      [
+       5,
+       "Slightly true"
+      ],
+      [
+       6,
+       "Somewhat true"
+      ],
+      [
+       7,
+       "Mostly true"
+      ],
+      [
+       8,
+       "Definitely true"
+      ]
+     ]
+    },
+    {
+     "key": "agency_q3",
+     "text": "I can think of many ways to reach my current goals",
+     "minimum": 1,
+     "maximum": 8,
+     "labels": [
+      [
+       1,
+       "Definitely false"
+      ],
+      [
+       2,
+       "Mostly false"
+      ],
+      [
+       3,
+       "Somewhat false"
+      ],
+      [
+       4,
+       "Slightly false"
+      ],
+      [
+       5,
+       "Slightly true"
+      ],
+      [
+       6,
+       "Somewhat true"
+      ],
+      [
+       7,
+       "Mostly true"
+      ],
+      [
+       8,
+       "Definitely true"
+      ]
+     ]
+    }
+   ],
+   "outro": ""
+  },
+  "fats": {
+   "intro": "In the past week, how often did you...",
+   "items": [
+    {
+     "key": "fats_1",
+     "text": "Change your thinking to be more realistic and helpful?",
+     "minimum": 0,
+     "maximum": 4,
+     "labels": [
+      [
+       0,
+       "Not at all"
+      ],
+      [
+       1,
+       "One or two days"
+      ],
+      [
+       2,
+       "Half the days"
+      ],
+      [
+       3,
+       "Almost every day"
+      ],
+      [
+       4,
+       "Every day"
+      ]
+     ]
+    },
+    {
+     "key": "fats_2",
+     "text": "Reframe a negative situation into a more positive one?",
+     "minimum": 0,
+     "maximum": 4,
+     "labels": [
+      [
+       0,
+       "Not at all"
+      ],
+      [
+       1,
+       "One or two days"
+      ],
+      [
+       2,
+       "Half the days"
+      ],
+      [
+       3,
+       "Almost every day"
+      ],
+      [
+       4,
+       "Every day"
+      ]
+     ]
+    },
+    {
+     "key": "fats_3",
+     "text": "Stop yourself from thinking unhelpful or unrealistic thoughts?",
+     "minimum": 0,
+     "maximum": 4,
+     "labels": [
+      [
+       0,
+       "Not at all"
+      ],
+      [
+       1,
+       "One or two days"
+      ],
+      [
+       2,
+       "Half the days"
+      ],
+      [
+       3,
+       "Almost every day"
+      ],
+      [
+       4,
+       "Every day"
+      ]
+     ]
+    },
+    {
+     "key": "fats_4",
+     "text": "Talk about your day with a friend or a family member?",
+     "minimum": 0,
+     "maximum": 4,
+     "labels": [
+      [
+       0,
+       "Not at all"
+      ],
+      [
+       1,
+       "One or two days"
+      ],
+      [
+       2,
+       "Half the days"
+      ],
+      [
+       3,
+       "Almost every day"
+      ],
+      [
+       4,
+       "Every day"
+      ]
+     ]
+    },
+    {
+     "key": "fats_5",
+     "text": "Have a meaningful conversation with someone?",
+     "minimum": 0,
+     "maximum": 4,
+     "labels": [
+      [
+       0,
+       "Not at all"
+      ],
+      [
+       1,
+       "One or two days"
+      ],
+      [
+       2,
+       "Half the days"
+      ],
+      [
+       3,
+       "Almost every day"
+      ],
+      [
+       4,
+       "Every day"
+      ]
+     ]
+    },
+    {
+     "key": "fats_6",
+     "text": "Talk with a friend or family member on the phone?",
+     "minimum": 0,
+     "maximum": 4,
+     "labels": [
+      [
+       0,
+       "Not at all"
+      ],
+      [
+       1,
+       "One or two days"
+      ],
+      [
+       2,
+       "Half the days"
+      ],
+      [
+       3,
+       "Almost every day"
+      ],
+      [
+       4,
+       "Every day"
+      ]
+     ]
+    },
+    {
+     "key": "fats_7",
+     "text": "Work on a project that was meaningful to you?",
+     "minimum": 0,
+     "maximum": 4,
+     "labels": [
+      [
+       0,
+       "Not at all"
+      ],
+      [
+       1,
+       "One or two days"
+      ],
+      [
+       2,
+       "Half the days"
+      ],
+      [
+       3,
+       "Almost every day"
+      ],
+      [
+       4,
+       "Every day"
+      ]
+     ]
+    },
+    {
+     "key": "fats_8",
+     "text": "Do something that was very satisfying for you?",
+     "minimum": 0,
+     "maximum": 4,
+     "labels": [
+      [
+       0,
+       "Not at all"
+      ],
+      [
+       1,
+       "One or two days"
+      ],
+      [
+       2,
+       "Half the days"
+      ],
+      [
+       3,
+       "Almost every day"
+      ],
+      [
+       4,
+       "Every day"
+      ]
+     ]
+    },
+    {
+     "key": "fats_9",
+     "text": "Do a hobby or personal interest on your own?",
+     "minimum": 0,
+     "maximum": 4,
+     "labels": [
+      [
+       0,
+       "Not at all"
+      ],
+      [
+       1,
+       "One or two days"
+      ],
+      [
+       2,
+       "Half the days"
+      ],
+      [
+       3,
+       "Almost every day"
+      ],
+      [
+       4,
+       "Every day"
+      ]
+     ]
+    },
+    {
+     "key": "fats_10",
+     "text": "Aim to spend time with positive people?",
+     "minimum": 0,
+     "maximum": 4,
+     "labels": [
+      [
+       0,
+       "Not at all"
+      ],
+      [
+       1,
+       "One or two days"
+      ],
+      [
+       2,
+       "Half the days"
+      ],
+      [
+       3,
+       "Almost every day"
+      ],
+      [
+       4,
+       "Every day"
+      ]
+     ]
+    },
+    {
+     "key": "fats_11",
+     "text": "Plan a pleasant activity to make you feel better?",
+     "minimum": 0,
+     "maximum": 4,
+     "labels": [
+      [
+       0,
+       "Not at all"
+      ],
+      [
+       1,
+       "One or two days"
+      ],
+      [
+       2,
+       "Half the days"
+      ],
+      [
+       3,
+       "Almost every day"
+      ],
+      [
+       4,
+       "Every day"
+      ]
+     ]
+    },
+    {
+     "key": "fats_12",
+     "text": "Plan to do something to motivate yourself?",
+     "minimum": 0,
+     "maximum": 4,
+     "labels": [
+      [
+       0,
+       "Not at all"
+      ],
+      [
+       1,
+       "One or two days"
+      ],
+      [
+       2,
+       "Half the days"
+      ],
+      [
+       3,
+       "Almost every day"
+      ],
+      [
+       4,
+       "Every day"
+      ]
+     ]
+    }
+   ],
+   "outro": ""
+  }
+ }
+}

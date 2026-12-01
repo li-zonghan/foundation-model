@@ -1,0 +1,71 @@
+section,quantity,value
+Data and procedure,Datasets,10
+Data and procedure,Continuous and binary outcomes,"33, 8"
+Data and procedure,"Whole training set: smallest, largest, median","423, 4722, 968"
+Prediction with human data on the outcome,"Whole training set, continuous: TabPFN, TabDPT, TabFM","19.46, 19.70, 19.72"
+Prediction with human data on the outcome,"Whole training set, continuous: Conventional ML, Statistical models","19.85, 20.17"
+Prediction with human data on the outcome,"Whole training set, continuous: MedianBaseline",24.20
+Prediction with human data on the outcome,"Whole training set, continuous: most accurate conventional model","LightGBM, 19.82"
+Prediction with human data on the outcome,"Whole training set, continuous: that model minus TabPFN",0.36
+Prediction with human data on the outcome,"Whole training set, binary: TabPFN, TabDPT, TabFM","35.17, 34.61, 34.62"
+Prediction with human data on the outcome,"Whole training set, binary: Conventional ML, Statistical models","35.69, 36.01"
+Prediction with human data on the outcome,"Whole training set, binary: MajorityBaseline",50.00
+Prediction with human data on the outcome,"Whole training set, binary: most accurate conventional model","RF, 34.70"
+Prediction with human data on the outcome,"Whole training set, binary: that model minus TabPFN",-0.47
+Prediction with human data on the outcome,"Whole training set, binary: family averages minus tabular models, range","0.5, 1.4"
+Prediction with human data on the outcome,"Continuous, all sizes: Conventional ML minus TabPFN and TabDPT, range","0.15, 0.47"
+Prediction with human data on the outcome,"Continuous, sizes 25 to full: Conventional ML minus TabFM","-0.75, -0.58, -0.20, -0.04, 0.02, 0.01, 0.06, 0.09, 0.10, 0.13"
+Prediction with human data on the outcome,"25 participants, continuous: Statistical models, LASSO","54.57, 23.25"
+Prediction with human data on the outcome,"25 participants, binary: Statistical models minus tabular models, range","2.96, 3.88"
+Prediction with human data on the outcome,"25 participants, binary: Conventional ML minus tabular models, range","1.66, 2.58"
+Prediction without human data on the outcome,"Zero-shot, continuous: GPT, Gemini, DeepSeek","21.77, 22.68, 22.51"
+Prediction without human data on the outcome,"Zero-shot, continuous: LLMs minus family averages with the whole training set, range","1.6, 2.8"
+Prediction without human data on the outcome,"25 participants, continuous: Conventional ML, Statistical models","22.82, 54.57"
+Prediction without human data on the outcome,Continuous: first size at which Conventional ML match the best LLM,100
+Prediction without human data on the outcome,Continuous: first size at which Statistical models match the best LLM,150
+Prediction without human data on the outcome,"Zero-shot, binary: GPT, Gemini, DeepSeek","41.45, 39.14, 38.16"
+Prediction without human data on the outcome,"Zero-shot, binary: LLMs minus family averages with the whole training set, range","2.2, 5.8"
+Prediction without human data on the outcome,"25 participants, binary: Conventional ML, Statistical models","46.77, 48.06"
+Prediction without human data on the outcome,Binary: first size at which Conventional ML match the best LLM,full
+Prediction without human data on the outcome,Binary: first size at which Statistical models match the best LLM,full
+Prediction without human data on the outcome,Continuous outcomes (of 33) on which GPT beats OLS / Logistic with the whole training set,13
+Prediction without human data on the outcome,Continuous outcomes (of 33) on which GPT beats LASSO / L1 with the whole training set,11
+Prediction without human data on the outcome,Continuous outcomes (of 33) on which GPT beats RF with the whole training set,9
+Prediction without human data on the outcome,Continuous outcomes (of 33) on which GPT beats XGBoost with the whole training set,8
+Prediction without human data on the outcome,Continuous outcomes (of 33) on which GPT beats LightGBM with the whole training set,8
+Prediction without human data on the outcome,Continuous: median sample size at which Conventional ML match GPT,100
+Prediction without human data on the outcome,Continuous: outcomes on which Conventional ML never match GPT (%),24.2
+Prediction without human data on the outcome,Continuous: median sample size at which Statistical models match GPT,150
+Prediction without human data on the outcome,Continuous: outcomes on which Statistical models never match GPT (%),33.3
+Prediction without human data on the outcome,Binary: median sample size at which Conventional ML match DeepSeek,150
+Prediction without human data on the outcome,Binary: outcomes on which Conventional ML never match DeepSeek (%),12.5
+Prediction without human data on the outcome,Binary: median sample size at which Statistical models match DeepSeek,250
+Prediction without human data on the outcome,Binary: outcomes on which Statistical models never match DeepSeek (%),37.5
+Prediction with a few examples in the prompt,"GPT, continuous: 0, 5, 10, 25 examples","21.77, 21.76, 21.65, 21.54"
+Prediction with a few examples in the prompt,"Gemini, continuous: 0, 5, 10, 25 examples","22.68, 21.50, 21.15, 20.85"
+Prediction with a few examples in the prompt,"DeepSeek, continuous: 0, 5, 10, 25 examples","22.51, 21.35, 20.94, 21.14"
+Prediction with a few examples in the prompt,"Statistical models, continuous: the same 25 participants",41.49
+Prediction with a few examples in the prompt,"Conventional ML, continuous: the same 25 participants",22.80
+Prediction with a few examples in the prompt,"TabPFN, continuous: the same 25 participants",22.75
+Prediction with a few examples in the prompt,"TabDPT, continuous: the same 25 participants",23.13
+Prediction with a few examples in the prompt,"TabFM, continuous: the same 25 participants",23.50
+Prediction with a few examples in the prompt,"GPT, binary: 0, 5, 10, 25 examples","41.45, 40.02, 40.26, 40.96"
+Prediction with a few examples in the prompt,"Gemini, binary: 0, 5, 10, 25 examples","39.14, 38.89, 38.52, 39.78"
+Prediction with a few examples in the prompt,"DeepSeek, binary: 0, 5, 10, 25 examples","38.16, 38.40, 39.86, 40.96"
+Prediction with a few examples in the prompt,"Statistical models, binary: the same 25 participants",48.26
+Prediction with a few examples in the prompt,"Conventional ML, binary: the same 25 participants",47.50
+Prediction with a few examples in the prompt,"TabPFN, binary: the same 25 participants",43.65
+Prediction with a few examples in the prompt,"TabDPT, binary: the same 25 participants",42.35
+Prediction with a few examples in the prompt,"TabFM, binary: the same 25 participants",43.38
+Prediction with a few examples in the prompt,"Gap between the mean prediction and the mean response (% of the scale range), 0 examples, range over LLMs","8.31, 9.70"
+Prediction with a few examples in the prompt,"Gap between the mean prediction and the mean response (% of the scale range), 25 examples, range over LLMs","6.68, 6.85"
+Prediction with a few examples in the prompt,"Correlation between predictions and responses, 0 examples, range over LLMs","0.37, 0.39"
+Prediction with a few examples in the prompt,"Correlation between predictions and responses, 25 examples, range over LLMs","0.37, 0.40"
+Prediction with a few examples in the prompt,"Participants assigned to the majority category (%), 0 examples, range over LLMs","60.33, 63.51"
+Prediction with a few examples in the prompt,"Participants assigned to the majority category (%), 25 examples, range over LLMs","77.21, 79.06"
+Prediction with a few examples in the prompt,"Classified correctly, majority category (%), 0 examples, range over LLMs","66.49, 69.12"
+Prediction with a few examples in the prompt,"Classified correctly, majority category (%), 25 examples, range over LLMs","83.00, 84.15"
+Prediction with a few examples in the prompt,"Classified correctly, less common category (%), 0 examples, range over LLMs","50.61, 56.79"
+Prediction with a few examples in the prompt,"Classified correctly, less common category (%), 25 examples, range over LLMs","33.94, 37.43"
+Practical guidance,Combinations (of 60) in which a tabular model is below both family averages,56
+Practical guidance,"The same by model (of 20): TabPFN, TabDPT, TabFM","20, 20, 16"

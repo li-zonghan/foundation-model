@@ -1,0 +1,16 @@
+# Versions used to check this code (Python 3.13)
+numpy==2.3.5
+pandas==2.3.3
+scikit-learn==1.8.0
+xgboost==3.4.0
+lightgbm==4.7.0
+optuna==4.5.0
+pyreadr==0.5.9
+# LLM requests
+openai
+google-genai
+# Tabular foundation models (install the ones you need)
+# torch==2.13.0
+# tabpfn==8.1.0
+# tabdpt==1.3.1
+# tabfm==1.0.1

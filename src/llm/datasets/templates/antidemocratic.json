@@ -1,0 +1,482 @@
+{
+ "dataset": "antidemocratic",
+ "profile": {
+  "gender": {
+   "1": "man",
+   "2": "woman",
+   "3": "person of another gender",
+   "": "person"
+  },
+  "education": {
+   "1": "high school education or less",
+   "2": "high school education or less",
+   "3": "some college education",
+   "4": "some college education",
+   "5": "some college education",
+   "6": "a bachelor's degree",
+   "7": "postgraduate education",
+   "8": "postgraduate education",
+   "9": "postgraduate education",
+   "": "an unreported education level"
+  },
+  "questions": {
+   "Gender": "What is your gender? (Male; Female; Other)",
+   "Race": "Please select which race / ethnicity you identify as. (Please select all that apply.) (Select all that apply: White / Caucasian; Black / African American; Hispanic / Latino; Asian / Asian American; Other)",
+   "Ideology": "In general, do you think of yourself as... (1-Extremely liberal; 2-Liberal; 3-Slightly liberal; 4-Moderate, middle of the road; 5-Slightly conservative; 6-Conservative; 7-Extremely conservative)",
+   "Party_Gen": "Generally speaking, do you usually think of yourself as a Republican, a Democrat, an Independent, or what? (Republican; Democrat; Independent; Other)",
+   "Party_Rep": "Would you call yourself a strong Republican or a not very strong Republican? (Strong Republican; Not very strong Republican)",
+   "Party_Dem": "Would you call yourself a strong Democrat or a not very strong Democrat? (Strong Democrat; Not very strong Democrat)",
+   "Party_Ind": "Do you think of yourself as closer to the Republican Party or the Democratic Party? (Closer to Republican Party; Neither; Closer to Democratic Party)",
+   "PI_Pre": "How important is being a {inparty} to you? (0-Not important at all; 50-Moderately important; 100-Extremely important)"
+  },
+  "labels": {
+   "Gender": {
+    "1": "Male",
+    "2": "Female",
+    "3": "Other"
+   },
+   "Race": {
+    "Race_1": "White / Caucasian",
+    "Race_2": "Black / African American",
+    "Race_3": "Hispanic / Latino",
+    "Race_4": "Asian / Asian American",
+    "Race_5": "Other"
+   },
+   "Party_Gen": {
+    "1": "Republican",
+    "2": "Democrat",
+    "3": "Independent",
+    "5": "Other"
+   },
+   "Party_Rep": {
+    "1": "Strong Republican",
+    "2": "Not very strong Republican"
+   },
+   "Party_Dem": {
+    "1": "Strong Democrat",
+    "2": "Not very strong Democrat"
+   },
+   "Party_Ind": {
+    "1": "Closer to Republican Party",
+    "2": "Neither",
+    "3": "Closer to Democratic Party"
+   }
+  }
+ },
+ "outcomes": {
+  "Democrat": {
+   "PA_Out": {
+    "intro": "We would like to get your feelings toward both Democrats and Republicans. We would like you to rate them using something we call the feeling thermometer.\n\nRatings between 50 degrees and 100 degrees mean that you feel favorable and warm toward them. Ratings between 0 degrees and 50 degrees mean that you don't feel favorable toward them and that you don't care too much for them. You would rate them at the 50 degree mark if you don't feel particularly warm or cold toward them.",
+    "items": [
+     {
+      "key": "outparty_feeling_thermometer",
+      "column": "PA_Fth_Rep_1",
+      "text": "How would you rate Republicans?",
+      "minimum": 0,
+      "maximum": 100,
+      "labels": [
+       [
+        0,
+        "Very cold or unfavorable feeling"
+       ],
+       [
+        50,
+        "No feeling at all"
+       ],
+       [
+        100,
+        "Very warm or favorable feeling"
+       ]
+      ]
+     }
+    ],
+    "outro": ""
+   },
+   "PA_DG": {
+    "intro": "You have been anonymously and randomly matched with another participant who identifies as a Republican.\n\nYou have been given 50 cents. You will now decide how to split these 50 cents between yourself and the Republican participant. You can give any amount between 0 cents and 50 cents to the other participant. The other participant cannot affect the outcome you choose.\n\nFor example:\n\n- If you give 0 cents, you will end up with 50 cents and the Republican participant will end up with 0 cents.\n\n- If you give 50 cents, you will end up with 0 cents and the Republican participant will end up with 50 cents.",
+    "items": [
+     {
+      "key": "cents_given",
+      "column": "PA_DG_1",
+      "text": "How many cents (if any) will you give to the Republican participant?",
+      "minimum": 0,
+      "maximum": 50,
+      "labels": []
+     }
+    ],
+    "outro": ""
+   },
+   "ADA": {
+    "intro": "Please indicate how much you disagree or agree with each of the following statements.",
+    "items": [
+     {
+      "key": "ADA_1",
+      "column": "ADA_1_1",
+      "text": "Democrats should reduce the number of polling stations in areas that support Republicans.",
+      "minimum": 0,
+      "maximum": 100,
+      "labels": [
+       [
+        0,
+        "Strongly disagree"
+       ],
+       [
+        50,
+        "Neither disagree nor agree"
+       ],
+       [
+        100,
+        "Strongly agree"
+       ]
+      ]
+     },
+     {
+      "key": "ADA_2",
+      "column": "ADA_2_1",
+      "text": "Democratic governors should ignore unfavorable court rulings by Republican-appointed judges.",
+      "minimum": 0,
+      "maximum": 100,
+      "labels": [
+       [
+        0,
+        "Strongly disagree"
+       ],
+       [
+        50,
+        "Neither disagree nor agree"
+       ],
+       [
+        100,
+        "Strongly agree"
+       ]
+      ]
+     },
+     {
+      "key": "ADA_3",
+      "column": "ADA_3_1",
+      "text": "Democratic governors should prosecute journalists who accuse Democratic politicians of misconduct without revealing sources.",
+      "minimum": 0,
+      "maximum": 100,
+      "labels": [
+       [
+        0,
+        "Strongly disagree"
+       ],
+       [
+        50,
+        "Neither disagree nor agree"
+       ],
+       [
+        100,
+        "Strongly agree"
+       ]
+      ]
+     },
+     {
+      "key": "ADA_4",
+      "column": "ADA_4_1",
+      "text": "Democrats should not accept the results of elections if they lose.",
+      "minimum": 0,
+      "maximum": 100,
+      "labels": [
+       [
+        0,
+        "Strongly disagree"
+       ],
+       [
+        50,
+        "Neither disagree nor agree"
+       ],
+       [
+        100,
+        "Strongly agree"
+       ]
+      ]
+     }
+    ],
+    "outro": ""
+   },
+   "SPV": {
+    "intro": "Please answer the following questions.",
+    "items": [
+     {
+      "key": "SPV_1",
+      "column": "SPV_1_2",
+      "text": "When, if ever, is it OK for Democrats to send threatening and intimidating messages to Republican party leaders?",
+      "minimum": 0,
+      "maximum": 100,
+      "labels": [
+       [
+        0,
+        "Never"
+       ],
+       [
+        100,
+        "Always"
+       ]
+      ]
+     },
+     {
+      "key": "SPV_2",
+      "column": "SPV_2_2",
+      "text": "When, if ever, is it OK for an ordinary Democrat in the public to harass an ordinary Republican on the Internet, in a way that makes the target feel frightened?",
+      "minimum": 0,
+      "maximum": 100,
+      "labels": [
+       [
+        0,
+        "Never"
+       ],
+       [
+        100,
+        "Always"
+       ]
+      ]
+     },
+     {
+      "key": "SPV_3",
+      "column": "SPV_3_1",
+      "text": "How much do you feel it is justified for Democrats to use violence in advancing their political goals these days?",
+      "minimum": 0,
+      "maximum": 100,
+      "labels": [
+       [
+        0,
+        "Never"
+       ],
+       [
+        100,
+        "Always"
+       ]
+      ]
+     },
+     {
+      "key": "SPV_4",
+      "column": "SPV_4_2",
+      "text": "How much do you feel it is justified for Democrats to use violence if the Republican party wins more races in the next election?",
+      "minimum": 0,
+      "maximum": 100,
+      "labels": [
+       [
+        0,
+        "Never"
+       ],
+       [
+        100,
+        "Always"
+       ]
+      ]
+     }
+    ],
+    "outro": ""
+   }
+  },
+  "Republican": {
+   "PA_Out": {
+    "intro": "We would like to get your feelings toward both Democrats and Republicans. We would like you to rate them using something we call the feeling thermometer.\n\nRatings between 50 degrees and 100 degrees mean that you feel favorable and warm toward them. Ratings between 0 degrees and 50 degrees mean that you don't feel favorable toward them and that you don't care too much for them. You would rate them at the 50 degree mark if you don't feel particularly warm or cold toward them.",
+    "items": [
+     {
+      "key": "outparty_feeling_thermometer",
+      "column": "PA_Fth_Dem_1",
+      "text": "How would you rate Democrats?",
+      "minimum": 0,
+      "maximum": 100,
+      "labels": [
+       [
+        0,
+        "Very cold or unfavorable feeling"
+       ],
+       [
+        50,
+        "No feeling at all"
+       ],
+       [
+        100,
+        "Very warm or favorable feeling"
+       ]
+      ]
+     }
+    ],
+    "outro": ""
+   },
+   "PA_DG": {
+    "intro": "You have been anonymously and randomly matched with another participant who identifies as a Democrat.\n\nYou have been given 50 cents. You will now decide how to split these 50 cents between yourself and the Democratic participant. You can give any amount between 0 cents and 50 cents to the other participant. The other participant cannot affect the outcome you choose.\n\nFor example:\n\n- If you give 0 cents, you will end up with 50 cents and the Democratic participant will end up with 0 cents.\n\n- If you give 50 cents, you will end up with 0 cents and the Democratic participant will end up with 50 cents.",
+    "items": [
+     {
+      "key": "cents_given",
+      "column": "PA_DG_1",
+      "text": "How many cents (if any) will you give to the Democratic participant?",
+      "minimum": 0,
+      "maximum": 50,
+      "labels": []
+     }
+    ],
+    "outro": ""
+   },
+   "ADA": {
+    "intro": "Please indicate how much you disagree or agree with each of the following statements.",
+    "items": [
+     {
+      "key": "ADA_1",
+      "column": "ADA_1_1",
+      "text": "Republicans should reduce the number of polling stations in areas that support Democrats.",
+      "minimum": 0,
+      "maximum": 100,
+      "labels": [
+       [
+        0,
+        "Strongly disagree"
+       ],
+       [
+        50,
+        "Neither disagree nor agree"
+       ],
+       [
+        100,
+        "Strongly agree"
+       ]
+      ]
+     },
+     {
+      "key": "ADA_2",
+      "column": "ADA_2_1",
+      "text": "Republican governors should ignore unfavorable court rulings by Democrat-appointed judges.",
+      "minimum": 0,
+      "maximum": 100,
+      "labels": [
+       [
+        0,
+        "Strongly disagree"
+       ],
+       [
+        50,
+        "Neither disagree nor agree"
+       ],
+       [
+        100,
+        "Strongly agree"
+       ]
+      ]
+     },
+     {
+      "key": "ADA_3",
+      "column": "ADA_3_1",
+      "text": "Republican governors should prosecute journalists who accuse Republican politicians of misconduct without revealing sources.",
+      "minimum": 0,
+      "maximum": 100,
+      "labels": [
+       [
+        0,
+        "Strongly disagree"
+       ],
+       [
+        50,
+        "Neither disagree nor agree"
+       ],
+       [
+        100,
+        "Strongly agree"
+       ]
+      ]
+     },
+     {
+      "key": "ADA_4",
+      "column": "ADA_4_1",
+      "text": "Republicans should not accept the results of elections if they lose.",
+      "minimum": 0,
+      "maximum": 100,
+      "labels": [
+       [
+        0,
+        "Strongly disagree"
+       ],
+       [
+        50,
+        "Neither disagree nor agree"
+       ],
+       [
+        100,
+        "Strongly agree"
+       ]
+      ]
+     }
+    ],
+    "outro": ""
+   },
+   "SPV": {
+    "intro": "Please answer the following questions.",
+    "items": [
+     {
+      "key": "SPV_1",
+      "column": "SPV_1_2",
+      "text": "When, if ever, is it OK for Republicans to send threatening and intimidating messages to Democratic party leaders?",
+      "minimum": 0,
+      "maximum": 100,
+      "labels": [
+       [
+        0,
+        "Never"
+       ],
+       [
+        100,
+        "Always"
+       ]
+      ]
+     },
+     {
+      "key": "SPV_2",
+      "column": "SPV_2_2",
+      "text": "When, if ever, is it OK for an ordinary Republican in the public to harass an ordinary Democrat on the Internet, in a way that makes the target feel frightened?",
+      "minimum": 0,
+      "maximum": 100,
+      "labels": [
+       [
+        0,
+        "Never"
+       ],
+       [
+        100,
+        "Always"
+       ]
+      ]
+     },
+     {
+      "key": "SPV_3",
+      "column": "SPV_3_1",
+      "text": "How much do you feel it is justified for Republicans to use violence in advancing their political goals these days?",
+      "minimum": 0,
+      "maximum": 100,
+      "labels": [
+       [
+        0,
+        "Never"
+       ],
+       [
+        100,
+        "Always"
+       ]
+      ]
+     },
+     {
+      "key": "SPV_4",
+      "column": "SPV_4_2",
+      "text": "How much do you feel it is justified for Republicans to use violence if the Democratic party wins more races in the next election?",
+      "minimum": 0,
+      "maximum": 100,
+      "labels": [
+       [
+        0,
+        "Never"
+       ],
+       [
+        100,
+        "Always"
+       ]
+      ]
+     }
+    ],
+    "outro": ""
+   }
+  }
+ }
+}
